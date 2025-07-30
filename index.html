@@ -1,16 +1,601 @@
+
 <!DOCTYPE html>
-<html>
-
+<html lang="ro">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSmart - CRM Integration & Automation Solutions</title>
+    <meta name="description" content="BSmart oferă soluții complete de integrare CRM, automatizări de vânzări, telefonie PBX și consultanță pentru afacerea ta.">
+    <meta name="keywords" content="CRM, Bitrix24, automatizare vânzări, PBX, WhatsApp Business, chatbots, landing pages">
+    <meta name="author" content="BSmart">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="BSmart - CRM Integration & Automation Solutions">
+    <meta property="og:description" content="Soluții complete de integrare CRM, automatizări de vânzări și consultanță pentru afacerea ta.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bsmart.md">
+    <meta property="og:image" content="https://bsmart.md/assets/og-image.jpg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <img src="assets/logo.svg" alt="BSmart Logo" class="nav__logo">
+                <span class="nav__title">BSmart</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link" data-i18n="nav.home">Acasă</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link" data-i18n="nav.services">Servicii</a></li>
+                    <li class="nav__item"><a href="#bitrix24" class="nav__link" data-i18n="nav.bitrix24">Bitrix24</a></li>
+                    <li class="nav__item"><a href="#cases" class="nav__link" data-i18n="nav.cases">Cazuri</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link" data-i18n="nav.about">Despre</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                
+                <div class="nav__language">
+                    <button class="lang-btn active" data-lang="ro">
+                        <img src="assets/flags/ro.svg" alt="Română">
+                    </button>
+                    <button class="lang-btn" data-lang="ru">
+                        <img src="assets/flags/ru.svg" alt="Русский">
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <img src="assets/flags/en.svg" alt="English">
+                    </button>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
 
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title" data-i18n="hero.title">
+                        Transformă-ți afacerea cu<br>
+                        <span class="hero__highlight">soluții CRM inteligente</span>
+                    </h1>
+                    <p class="hero__description" data-i18n="hero.description">
+                        Integrăm, automatizăm și optimizăm procesele tale de vânzări cu tehnologii de vârf. 
+                        De la CRM până la chatbots și landing pages personalizate.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn--primary" data-i18n="hero.cta_primary">Consultație Gratuită</a>
+                        <a href="#services" class="btn btn--secondary" data-i18n="hero.cta_secondary">Descoperă Serviciile</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__3d" id="hero-3d"></div>
+                </div>
+            </div>
+            <div class="hero__particles" id="particles"></div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="services.title">Serviciile Noastre</h2>
+                    <p class="section__subtitle" data-i18n="services.subtitle">
+                        Soluții complete pentru digitalizarea și automatizarea afacerii tale
+                    </p>
+                </div>
+                
+                <div class="services__grid">
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.crm.title">Integrare CRM</h3>
+                        <p class="service__description" data-i18n="services.crm.description">
+                            Implementăm și configurăm sisteme CRM adaptate perfect nevoilor tale
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.automation.title">Automatizări Vânzări</h3>
+                        <p class="service__description" data-i18n="services.automation.description">
+                            Automatizăm procesele de vânzări și suport pentru eficiență maximă
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.pbx.title">Telefonie PBX</h3>
+                        <p class="service__description" data-i18n="services.pbx.description">
+                            Sisteme de telefonie inteligente integrate cu CRM-ul tău
+                        </p>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.whatsapp.title">WhatsApp Business</h3>
+                        <p class="service__description" data-i18n="services.whatsapp.description">
+                            Integrare WhatsApp Business API pentru comunicare automată
+                        </p>
+                    </div>
+                    
+                    <div class="service__card service__card--highlight">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.landing.title">Landing Pages + Chatbots</h3>
+                        <p class="service__description" data-i18n="services.landing.description">
+                            Pagini de destinație optimizate și chatbots inteligente pentru conversii maxime
+                        </p>
+                        <div class="service__badge" data-i18n="services.featured">Recomandat</div>
+                    </div>
+                    
+                    <div class="service__card">
+                        <div class="service__icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service__title" data-i18n="services.consulting.title">Consultanță</h3>
+                        <p class="service__description" data-i18n="services.consulting.description">
+                            Strategii personalizate pentru optimizarea proceselor de business
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bitrix24 Section -->
+        <section class="bitrix section" id="bitrix24">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="bitrix.title">Soluții Bitrix24</h2>
+                    <p class="section__subtitle" data-i18n="bitrix.subtitle">
+                        Platformă completă pentru managementul relațiilor cu clienții
+                    </p>
+                </div>
+                
+                <div class="bitrix__slider">
+                    <div class="bitrix__slides">
+                        <div class="bitrix__slide active">
+                            <div class="bitrix__content">
+                                <h3 data-i18n="bitrix.crm.title">CRM Integrat</h3>
+                                <p data-i18n="bitrix.crm.description">
+                                    Gestionează leads, contacte și oportunități într-o singură platformă
+                                </p>
+                            </div>
+                            <div class="bitrix__visual">
+                                <svg class="bitrix__diagram" viewBox="0 0 400 300">
+                                    <defs>
+                                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0B1F3B;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#9AD84B;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect x="50" y="50" width="80" height="60" rx="10" fill="url(#grad1)" opacity="0.8"/>
+                                    <rect x="160" y="50" width="80" height="60" rx="10" fill="url(#grad1)" opacity="0.6"/>
+                                    <rect x="270" y="50" width="80" height="60" rx="10" fill="url(#grad1)" opacity="0.4"/>
+                                    <rect x="105" y="150" width="80" height="60" rx="10" fill="url(#grad1)" opacity="0.8"/>
+                                    <rect x="215" y="150" width="80" height="60" rx="10" fill="url(#grad1)" opacity="0.6"/>
+                                    <!-- Connection lines -->
+                                    <line x1="90" y1="110" x2="200" y2="110" stroke="#D4A017" stroke-width="2"/>
+                                    <line x1="200" y1="110" x2="310" y2="110" stroke="#D4A017" stroke-width="2"/>
+                                    <line x1="145" y1="110" x2="145" y2="150" stroke="#D4A017" stroke-width="2"/>
+                                    <line x1="255" y1="110" x2="255" y2="150" stroke="#D4A017" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                        
+                        <div class="bitrix__slide">
+                            <div class="bitrix__content">
+                                <h3 data-i18n="bitrix.pbx.title">Telefonie PBX</h3>
+                                <p data-i18n="bitrix.pbx.description">
+                                    Sistem telefonic integrat cu înregistrarea apelurilor
+                                </p>
+                            </div>
+                            <div class="bitrix__visual">
+                                <svg class="bitrix__diagram" viewBox="0 0 400 300">
+                                    <circle cx="200" cy="150" r="80" fill="none" stroke="#0B1F3B" stroke-width="3"/>
+                                    <circle cx="200" cy="150" r="40" fill="#9AD84B" opacity="0.7"/>
+                                    <circle cx="120" cy="100" r="20" fill="#D4A017"/>
+                                    <circle cx="280" cy="100" r="20" fill="#D4A017"/>
+                                    <circle cx="120" cy="200" r="20" fill="#D4A017"/>
+                                    <circle cx="280" cy="200" r="20" fill="#D4A017"/>
+                                    <!-- Connection lines -->
+                                    <line x1="140" y1="110" x2="170" y2="135" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="260" y1="110" x2="230" y2="135" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="140" y1="190" x2="170" y2="165" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="260" y1="190" x2="230" y2="165" stroke="#0B1F3B" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                        
+                        <div class="bitrix__slide">
+                            <div class="bitrix__content">
+                                <h3 data-i18n="bitrix.social.title">Rețele Sociale</h3>
+                                <p data-i18n="bitrix.social.description">
+                                    Integrare cu WhatsApp, Facebook și alte platforme sociale
+                                </p>
+                            </div>
+                            <div class="bitrix__visual">
+                                <svg class="bitrix__diagram" viewBox="0 0 400 300">
+                                    <rect x="180" y="130" width="40" height="40" rx="5" fill="#0B1F3B"/>
+                                    <rect x="120" y="80" width="35" height="35" rx="5" fill="#9AD84B"/>
+                                    <rect x="245" y="80" width="35" height="35" rx="5" fill="#9AD84B"/>
+                                    <rect x="120" y="185" width="35" height="35" rx="5" fill="#9AD84B"/>
+                                    <rect x="245" y="185" width="35" height="35" rx="5" fill="#9AD84B"/>
+                                    <rect x="70" y="130" width="35" height="35" rx="5" fill="#D4A017"/>
+                                    <rect x="295" y="130" width="35" height="35" rx="5" fill="#D4A017"/>
+                                    <!-- Connection lines -->
+                                    <line x1="155" y1="97" x2="185" y2="135" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="245" y1="97" x2="215" y2="135" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="155" y1="202" x2="185" y2="165" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="245" y1="202" x2="215" y2="165" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="105" y1="147" x2="180" y2="147" stroke="#0B1F3B" stroke-width="2"/>
+                                    <line x1="220" y1="147" x2="295" y2="147" stroke="#0B1F3B" stroke-width="2"/>
+                                </svg>
+                            </div>
+                        </div>
+                        
+                        <div class="bitrix__slide">
+                            <div class="bitrix__content">
+                                <h3 data-i18n="bitrix.automation.title">Automatizări</h3>
+                                <p data-i18n="bitrix.automation.description">
+                                    Fluxuri de lucru automatizate pentru eficiență maximă
+                                </p>
+                            </div>
+                            <div class="bitrix__visual">
+                                <svg class="bitrix__diagram" viewBox="0 0 400 300">
+                                    <path d="M50 150 L120 100 L190 150 L260 100 L330 150" 
+                                          fill="none" stroke="#0B1F3B" stroke-width="4"/>
+                                    <circle cx="50" cy="150" r="15" fill="#9AD84B"/>
+                                    <circle cx="120" cy="100" r="15" fill="#D4A017"/>
+                                    <circle cx="190" cy="150" r="15" fill="#9AD84B"/>
+                                    <circle cx="260" cy="100" r="15" fill="#D4A017"/>
+                                    <circle cx="330" cy="150" r="15" fill="#9AD84B"/>
+                                    <!-- Flow arrows -->
+                                    <polygon points="85,125 95,135 85,145" fill="#0B1F3B"/>
+                                    <polygon points="155,125 165,135 155,145" fill="#0B1F3B"/>
+                                    <polygon points="225,125 235,135 225,145" fill="#0B1F3B"/>
+                                    <polygon points="295,125 305,135 295,145" fill="#0B1F3B"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bitrix__controls">
+                        <button class="bitrix__prev" aria-label="Previous slide">‹</button>
+                        <div class="bitrix__dots">
+                            <button class="bitrix__dot active" data-slide="0"></button>
+                            <button class="bitrix__dot" data-slide="1"></button>
+                            <button class="bitrix__dot" data-slide="2"></button>
+                            <button class="bitrix__dot" data-slide="3"></button>
+                        </div>
+                        <button class="bitrix__next" aria-label="Next slide">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Section -->
+        <section class="cases section" id="cases">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="cases.title">Studii de Caz</h2>
+                    <p class="section__subtitle" data-i18n="cases.subtitle">
+                        Rezultate concrete pentru clienții noștri
+                    </p>
+                </div>
+                
+                <div class="cases__grid">
+                    <div class="case__card">
+                        <div class="case__stats">
+                            <div class="case__stat">
+                                <span class="case__number">+150%</span>
+                                <span class="case__label" data-i18n="cases.case1.metric1">Creșterea vânzărilor</span>
+                            </div>
+                            <div class="case__stat">
+                                <span class="case__number">-60%</span>
+                                <span class="case__label" data-i18n="cases.case1.metric2">Timp procesare leads</span>
+                            </div>
+                        </div>
+                        <h3 class="case__title" data-i18n="cases.case1.title">E-commerce Fashion</h3>
+                        <p class="case__description" data-i18n="cases.case1.description">
+                            Implementare completă CRM cu automatizări pentru procesarea comenzilor și suportul clienților.
+                        </p>
+                    </div>
+                    
+                    <div class="case__card">
+                        <div class="case__stats">
+                            <div class="case__stat">
+                                <span class="case__number">+200%</span>
+                                <span class="case__label" data-i18n="cases.case2.metric1">Lead-uri calificate</span>
+                            </div>
+                            <div class="case__stat">
+                                <span class="case__number">+85%</span>
+                                <span class="case__label" data-i18n="cases.case2.metric2">Rata de conversie</span>
+                            </div>
+                        </div>
+                        <h3 class="case__title" data-i18n="cases.case2.title">Consultanță Juridică</h3>
+                        <p class="case__description" data-i18n="cases.case2.description">
+                            Sistem complet de management clienți cu telefonie integrată și chatbot pentru programări.
+                        </p>
+                    </div>
+                    
+                    <div class="case__card">
+                        <div class="case__stats">
+                            <div class="case__stat">
+                                <span class="case__number">-40%</span>
+                                <span class="case__label" data-i18n="cases.case3.metric1">Costuri operaționale</span>
+                            </div>
+                            <div class="case__stat">
+                                <span class="case__number">+120%</span>
+                                <span class="case__label" data-i18n="cases.case3.metric2">Productivitatea echipei</span>
+                            </div>
+                        </div>
+                        <h3 class="case__title" data-i18n="cases.case3.title">Servicii IT</h3>
+                        <p class="case__description" data-i18n="cases.case3.description">
+                            Automatizare completă a proceselor de ticketing și suport cu integrare WhatsApp Business.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about__container">
+                    <div class="about__content">
+                        <h2 class="section__title" data-i18n="about.title">Despre BSmart</h2>
+                        <p class="about__description" data-i18n="about.description">
+                            Cu peste 5 ani de experiență în digitalizarea afacerilor, BSmart este partenerul tău de încredere 
+                            pentru transformarea digitală. Echipa noastră de experți combină cunoștințele tehnice avansate 
+                            cu înțelegerea profundă a nevoilor de business.
+                        </p>
+                        
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="about.feature1.title">Expertiză Dovedită</h3>
+                                    <p data-i18n="about.feature1.description">Peste 100 de proiecte implementate cu succes</p>
+                                </div>
+                            </div>
+                            
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="about.feature2.title">Suport 24/7</h3>
+                                    <p data-i18n="about.feature2.description">Echipa noastră este mereu disponibilă pentru tine</p>
+                                </div>
+                            </div>
+                            
+                            <div class="about__feature">
+                                <div class="about__feature-icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 data-i18n="about.feature3.title">Soluții Personalizate</h3>
+                                    <p data-i18n="about.feature3.description">Fiecare proiect este adaptat nevoilor tale unice</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about__visual">
+                        <div class="about__image">
+                            <div class="about__stats">
+                                <div class="about__stat">
+                                    <span class="about__stat-number">100+</span>
+                                    <span class="about__stat-label" data-i18n="about.stat1">Proiecte</span>
+                                </div>
+                                <div class="about__stat">
+                                    <span class="about__stat-number">5+</span>
+                                    <span class="about__stat-label" data-i18n="about.stat2">Ani Experiență</span>
+                                </div>
+                                <div class="about__stat">
+                                    <span class="about__stat-number">24/7</span>
+                                    <span class="about__stat-label" data-i18n="about.stat3">Suport</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title" data-i18n="contact.title">Contactează-ne</h2>
+                    <p class="section__subtitle" data-i18n="contact.subtitle">
+                        Începe transformarea digitală a afacerii tale astăzi
+                    </p>
+                </div>
+                
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="contact.address.title">Adresa</h3>
+                                <p data-i18n="contact.address.value">Chișinău, Moldova</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="contact.phone.title">Telefon</h3>
+                                <p><a href="tel:+37360123456">+373 60 123 456</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="contact.email.title">Email</h3>
+                                <p><a href="mailto:contact@bsmart.md">contact@bsmart.md</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" id="contact-form">
+                        <div class="form__group">
+                            <input type="text" id="name" name="name" required class="form__input">
+                            <label for="name" class="form__label" data-i18n="contact.form.name">Nume complet</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <input type="text" id="company" name="company" class="form__input">
+                            <label for="company" class="form__label" data-i18n="contact.form.company">Compania</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <input type="email" id="email" name="email" required class="form__input">
+                            <label for="email" class="form__label" data-i18n="contact.form.email">Email</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <input type="tel" id="phone" name="phone" class="form__input">
+                            <label for="phone" class="form__label" data-i18n="contact.form.phone">Telefon</label>
+                        </div>
+                        
+                        <div class="form__group">
+                            <select id="interest" name="interest" required class="form__select">
+                                <option value="" data-i18n="contact.form.interest.placeholder">Selectează serviciul de interes</option>
+                                <option value="crm" data-i18n="contact.form.interest.crm">Integrare CRM</option>
+                                <option value="automation" data-i18n="contact.form.interest.automation">Automatizări</option>
+                                <option value="pbx" data-i18n="contact.form.interest.pbx">Telefonie PBX</option>
+                                <option value="whatsapp" data-i18n="contact.form.interest.whatsapp">WhatsApp Business</option>
+                                <option value="landing" data-i18n="contact.form.interest.landing">Landing Pages</option>
+                                <option value="chatbots" data-i18n="contact.form.interest.chatbots">Chatbots</option>
+                                <option value="consulting" data-i18n="contact.form.interest.consulting">Consultanță</option>
+                                <option value="other" data-i18n="contact.form.interest.other">Altceva</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form__group">
+                            <textarea id="message" name="message" rows="5" class="form__textarea"></textarea>
+                            <label for="message" class="form__label" data-i18n="contact.form.message">Mesajul tău</label>
+                        </div>
+                        
+                        <div class="form__group form__checkbox">
+                            <input type="checkbox" id="gdpr" name="gdpr" required class="form__check">
+                            <label for="gdpr" class="form__check-label">
+                                <span data-i18n="contact.form.gdpr">
+                                    Sunt de acord cu prelucrarea datelor personale conform GDPR
+                                </span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.form.submit">
+                            Trimite Mesajul
+                        </button>
+                        
+                        <div class="form__status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <img src="assets/logo.svg" alt="BSmart Logo" class="footer__logo">
+                    <p class="footer__description" data-i18n="footer.description">
+                        Transformăm afacerile prin tehnologie și inovație
+                    </p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title" data-i18n="footer.services.title">Servicii</h3>
+                        <ul class="footer__list">
+                            <li><a href="#services" data-i18n="footer.services.crm">Integrare CRM</a></li>
+                            <li><a href="#services" data-i18n="footer.services.automation">Automatizări</a></li>
+                            <li><a href="#services" data-i18n="footer.services.pbx">Telefonie PBX</a></li>
+                            <li><a href="#services" data-i18n="footer.services.consulting">Consultanță</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h3 class="footer__title" data-i18n="footer.company.title">Companie</h3>
+                        <ul class="footer__list">
+                            <li><a href="#about" data-i18n="footer.company.about">Despre noi</a></li>
+                            <li><a href="#cases" data-i18n="footer.company.cases">Studii de caz</a></li>
+                            <li><a href="#contact" data-i18n="footer.company.contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 BSmart. <span data-i18n="footer.copyright">Toate drepturile rezervate.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
