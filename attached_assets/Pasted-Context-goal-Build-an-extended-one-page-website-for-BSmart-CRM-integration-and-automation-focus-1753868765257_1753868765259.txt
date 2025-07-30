@@ -1,0 +1,170 @@
+Context & goal
+Build an extended one‑page website for BSmart (CRM integration and automation), focused on B2B decision‑makers. Purpose: showcase services and drive leads (primary CTA: “Request a Quote”).
+
+1) Tech stack & deliverables
+Mandatory stack: Semantic HTML5, CSS3 (Flex/Grid), vanilla JavaScript (no framework), fully responsive (mobile‑first).
+
+Files to deliver:
+
+index.html, styles.css, app.js, assets/ (optimized SVG/images), favicon, logo.svg.
+
+README.md with run/build/hosting instructions, form integration (EmailJS/Formspree), and steps for domain + email setup.
+
+Code quality: Accessible (ARIA, color contrast), on‑page SEO (meta, Open Graph), Lighthouse > 90 across Performance/Accessibility/Best Practices/SEO.
+
+Smart header: Hides on scroll down and reappears on scroll up (JS).
+
+i18n: 3 languages — Romanian (default), Russian, English — flag icons in the header; persist selection via localStorage.
+
+Important: Do not include any numeric classification codes (remove any “62.02”, “62.01”, etc.).
+
+2) Visual identity
+Brand name: BSmart.
+
+Logo: Create a minimalist SVG logo featuring a tech‑inspired bee (geometric shapes, subtle circuit paths). Provide full logo + symbol mark.
+
+Color palette (luxury, modern, B2B):
+
+Primary deep blue: #0B1F3B
+
+Accent 1 (mustard): #D4A017
+
+Accent 2 (refined lime): #9AD84B
+
+Primary text gray: #1C1C1C
+
+Secondary/UI gray: #6B7280
+
+Light background: #F7F7FA
+
+States: success #22C55E, warning #F59E0B, error #EF4444
+
+Typography: Google Fonts Inter (headings 700/800) and Manrope (body 400/600).
+
+UI style: 16px rounded corners, soft shadows, tasteful micro‑interactions on hover/focus, solid buttons with clear hover outlines.
+
+3) Structure & content (RO = default; RU/EN via translation file)
+Navbar: BSmart logo (left), menu items (Hero, Services, Bitrix24, Case Studies, About, Contact), language switcher with flags. Sticky + hide/show on scroll.
+
+Hero (above the fold):
+
+Headline: “We automate your processes so you gain time and clarity.”
+
+Subheadline: “CRM integration, landing pages, chatbots, PBX telephony, and omnichannel connections.”
+
+Primary CTA: “Request a Quote” (scroll to Contact). Secondary CTA: “See Capabilities.”
+
+Background with a subtle 3D animation (CSS perspective + parallax; optionally a very light Three.js mesh — if used, document in README).
+
+Services (no numeric codes): grid of cards:
+
+CRM integration (process analysis, data migration, automations)
+
+Sales & support automation (pipeline, lead scoring, SLAs)
+
+PBX telephony integration (call tracking, IVR, recordings)
+
+Omnichannel: WhatsApp/Meta, email, live chat
+
+Landing pages with tracking & A/B testing
+
+Chatbots & automated conversations
+
+Business & management consulting (processes, cost reduction, marketing)
+
+PR & corporate communications (messaging, reputation)
+
+Advertising & media buying (campaigns, reporting)
+
+Market research & surveys
+
+IT training & certifications (courses, assessment)
+
+The “+ landing pages, chatbots” highlight should appear in an additional callout/badge to draw attention.
+
+Bitrix24 section (with explanatory images):
+
+Sub‑sections: CRM & Deals, Tasks & Projects, Telephony PBX, Meta/WhatsApp integration, Automations (triggers/robots), Contact Center.
+
+Use custom SVGs/diagrams (no proprietary logos). Explain flows clearly, e.g.: Lead from Facebook Ads → CRM → sales task → PBX call → automated deal stage.
+
+Include a slider/carousel with 4–6 optimized diagrams/visuals.
+
+Case Studies / Results: 2–3 mini‑cases (placeholder copy & KPIs), each card shows “Problem → Solution → Impact.”
+
+About BSmart: mission and a 3‑step methodology (Discovery → Implementation → Training & Support).
+
+Contact (lead gen form): Name, Company, Email, Phone, Interest (select), Message, GDPR consent, reCAPTCHA/antispam.
+
+Demo submission: send via EmailJS or Formspree to morari.nicolae1998@gmail.com.
+
+Show success/error notifications and accessible validations.
+
+4) i18n — implementation details
+In app.js, define translations = { ro: {...}, ru: {...}, en: {...} } for all static text (menus, titles, CTAs, section copy).
+
+RO is default; auto‑load the last chosen language from localStorage.
+
+Language switching updates the DOM without reloading the page.
+
+5) Animations & 3D (subtle, relevant)
+Micro‑interactions: card hover (slight lift + shadow), buttons (scale ~1.02), icons (gentle 3–5° rotation on hover).
+
+Light parallax in Hero and Bitrix24 sections (max translateZ 40–60px).
+
+Performance‑first: use will-change, honor prefers-reduced-motion, animate only compositor‑friendly properties. If adding Three.js, load lazily and limit geometry.
+
+6) Performance, accessibility, SEO
+Images in WebP/SVG, loading="lazy", proper dimensions, srcset.
+
+Proper H1–H3 hierarchy, ARIA labels, visible focus states.
+
+Meta tags, sitemap.xml, robots.txt, favicons, simple web manifest.
+
+7) Form & email/Bitrix (demo)
+Implement EmailJS (or Formspree) with placeholder keys and clear README instructions.
+
+Include the JSON payload structure in code comments.
+
+Document extension points for Bitrix24 (e.g., creating a CRM lead via webhook).
+
+8) Deploy & operations
+Domain: in README.md, propose 2–3 cost‑effective registrars for bsmart.md (compare annual price + renewal).
+
+Hosting (low‑cost, reliable): recommend 2 options (e.g., Netlify/Cloudflare Pages/Vercel + a shared hosting alternative) with DNS setup steps.
+
+Company email: choose between Google Workspace and Microsoft 365 (pick the cheapest viable starter plan); explain MX, SPF, DKIM, DMARC basics.
+
+Private GitHub repo: include step‑by‑step instructions (create private repo, push code, optional CI deploy, handling secret keys).
+
+9) Acceptance & testing
+Lighthouse > 90 across all categories; CLS < 0.1.
+
+Cross‑device tests (iPhone/Android) and cross‑browser (Chrome/Firefox/Edge).
+
+Header hide/show is stable, no jitter.
+
+i18n: all strings switch correctly; graceful fallback if a key is missing.
+
+Form: strong validations, accessible error messages, successful email delivery to the provided address.
+
+10) Starter copy (RO; provide RU/EN in translations)
+Hero H1: “Automatizăm procesele ca să câștigi timp și claritate.”
+
+Hero sub: “Integrare CRM, landing pages, chatboți, telefonie PBX și conectări omnichannel.”
+
+CTAs: “Solicită ofertă” / “Vezi capabilități”
+
+Bitrix24 intro: “Conectăm CRM, telefonia PBX și canalele tale digitale într‑un flux unic. Mai puțină muncă repetitivă, mai mult focus pe rezultate.”
+
+Contact: “Spune‑ne pe scurt ce ai nevoie. Revenim rapid.”
+
+Final requirement
+Deliver the complete project (files + README).
+
+Do not include any numeric classification codes.
+
+Luxury, modern, B2B look & feel; premium color use and tasteful animations.
+
+Clean, well‑commented code, ready to push to a private GitHub repo.
+
