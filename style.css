@@ -271,7 +271,9 @@ a {
   display: flex;
   align-items: center;
   position: relative;
-  background: linear-gradient(135deg, rgba(11, 31, 59, 0.05), rgba(154, 216, 75, 0.05));
+  background: 
+    linear-gradient(135deg, rgba(11, 31, 59, 0.85), rgba(11, 31, 59, 0.75)),
+    url('../attached_assets/background_1754245857731.webp') center/cover no-repeat;
   overflow: hidden;
 }
 
@@ -286,6 +288,14 @@ a {
 
 .hero__content {
   z-index: 2;
+}
+
+.hero__title {
+  color: var(--white);
+}
+
+.hero__description {
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .hero__title {
@@ -814,7 +824,9 @@ a {
 .footer__logo {
   width: 50px;
   height: 50px;
-  filter: brightness(0) invert(1);
+  background: var(--white);
+  border-radius: var(--border-radius);
+  padding: 0.25rem;
 }
 
 .footer__description {
