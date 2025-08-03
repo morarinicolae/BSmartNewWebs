@@ -181,8 +181,8 @@ a {
 }
 
 .nav__logo {
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   background: transparent;
 }
 
@@ -828,8 +828,8 @@ a {
 }
 
 .footer__logo {
-  width: 50px;
-  height: 50px;
+  width: 60px;
+  height: 60px;
   background: transparent;
   border-radius: var(--border-radius);
 }
@@ -1098,7 +1098,7 @@ a {
   }
 }
 .nav__logo {
-  height: 32px;
+  height: 42px;
   width: auto;
   transition: var(--transition);
 }
